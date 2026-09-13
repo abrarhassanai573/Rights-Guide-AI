@@ -1,0 +1,7 @@
+numpy
+sentence-transformers
+pdfplumber
+google-genai
+groq
+python-dotenv
+streamlit

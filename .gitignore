@@ -1,0 +1,17 @@
+# Secrets — never commit real keys
+.env
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local chat database (each deployment gets its own fresh one)
+rights_guide_chats.sqlite3
