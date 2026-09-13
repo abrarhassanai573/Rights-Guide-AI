@@ -51,8 +51,8 @@ def get_api_key(name):
 GEMINI_API_KEY = get_api_key("GEMINI_API_KEY")
 GROQ_API_KEY = get_api_key("GROQ_API_KEY")
 
-GEMINI_MODEL = "gemini-2.0-flash"
-GROQ_MODEL = "llama-3.3-70b-versatile"
+GEMINI_MODEL = "gemini-3.6-flash"
+GROQ_MODEL = "openai/gpt-oss-120b"
 
 DEFAULT_TOP_K = 5
 
